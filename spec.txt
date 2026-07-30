@@ -1,0 +1,13 @@
+kernel driver for raspberry pi4
+
+oled display SSD1306 on I2C
+128x64 pixels
+
+display on the following lines
+1: IP
+2: Memory usage
+3: Cpu Usage
+4: Cpu Temp
+
+makefile with make, clean, load and unload
+load module at startup, exit if no display found to prevent system hang.

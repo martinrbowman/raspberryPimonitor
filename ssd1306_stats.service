@@ -1,0 +1,15 @@
+[Unit]
+Description=SSD1306 OLED Stats Display
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/sbin/insmod /home/martin/pi_display/ssd1306_stats.ko
+ExecStop=/sbin/rmmod ssd1306_stats
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
